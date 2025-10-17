@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sneha Reddy — Portfolio</title>
+  <meta name="description" content="Sneha Reddy — AI & Data Science | Full-stack Developer | React Native" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="favicon.png" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#hero">Sneha Reddy</a>
+      <nav class="nav" id="nav">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="nav-toggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="hero" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <h1>Hello — I'm <span class="accent">Sneha Reddy</span></h1>
+          <p class="lead">
+            Second-year B.Tech student (AI & Data Science) — Full-stack & ML enthusiast.
+            I build ML prototypes, mobile apps (React Native), and web apps with Django / MERN.
+          </p>
+          <div class="hero-cta">
+            <a class="btn" href="#projects">See Projects</a>
+            <a class="btn btn-outline" href="#contact">Contact Me</a>
+          </div>
+          <ul class="meta">
+            <li><strong>Email:</strong> snehareddybobbali@gmail.com</li>
+            <li><strong>Phone:</strong> 9553481375</li>
+            <li><strong>Location:</strong> Hyderabad, India</li>
+          </ul>
+        </div>
+        <div class="hero-right">
+          <div class="profile-card">
+            <!-- Replace with actual photo if available -->
+            <div class="photo" aria-hidden="true">SR</div>
+            <div class="profile-info">
+              <h3>B. Sneha Reddy</h3>
+              <p>AI & Data Science · React Native · MERN · Django · ML</p>
+              <div class="badges">
+                <span>CGPA 9.46</span>
+                <span>Second Year</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section container">
+      <h2 class="section-title">About</h2>
+      <div class="about-grid">
+        <div>
+          <p>
+            I’m a second-year B.Tech student at KL University specializing in AI and Data Science.
+            I have hands-on experience building CNN models (speaker verification), creating MLOps
+            pipelines, and developing full-stack web and mobile applications. I enjoy solving
+            real-world problems with ML and clean engineering.
+          </p>
+          <p>
+            Tech I use: Django, MERN, React Native, Python, Java, C, MongoDB, SQL.
+          </p>
+          <a class="btn" href="RESUME_Snehareddyb.pdf" download>Download Resume</a>
+        </div>
+        <div class="education">
+          <h3>Education</h3>
+          <ul>
+            <li><strong>B.Tech — AI & Data Science</strong><br/>KL University — CGPA: 9.46</li>
+            <li><strong>Intermediate (MPC)</strong><br/>Sri Chaitanya — 93.2%</li>
+            <li><strong>Secondary (10th)</strong><br/>Scholars Academy — 82%</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section container">
+      <h2 class="section-title">Projects</h2>
+
+      <div class="projects-filter">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="ml">Machine Learning</button>
+        <button class="filter" data-filter="web">Web</button>
+        <button class="filter" data-filter="mobile">Mobile</button>
+      </div>
+
+      <div class="project-grid" id="project-grid">
+        <!-- Project card: CNN-based Speaker Verification -->
+        <article class="card project-card" data-type="ml">
+          <div class="card-inner">
+            <h3>CNN-based Speaker Verification</h3>
+            <p>Implemented CNN-based speaker identification: 88% accuracy on a 50-speaker dataset. Extending to classroom voice recordings.</p>
+            <p class="meta small"><strong>Tech:</strong> Python, CNN, Librosa, PyTorch</p>
+            <a class="btn-sm" href="#" target="_blank" rel="noopener">View Repo</a>
+          </div>
+        </article>
+
+        <article class="card project-card" data-type="mobile">
+          <div class="card-inner">
+            <h3>QuizDeck (React Native)</h3>
+            <p>Mobile app for creating, taking, and managing quizzes. Features interactive flashcards, timers, scoring, and friend challenges.</p>
+            <p class="meta small"><strong>Tech:</strong> React Native, Firebase</p>
+            <a class="btn-sm" href="#" target="_blank" rel="noopener">View Repo</a>
+          </div>
+        </article>
+
+        <article class="card project-card" data-type="web">
+          <div class="card-inner">
+            <h3>MLOps with Iris Dataset</h3>
+            <p>MLOps pipeline built with Django & Jupyter. API to serve models, preprocessing, and observability for Iris dataset ML pipeline.</p>
+            <p class="meta small"><strong>Tech:</strong> Django, Docker, REST API</p>
+            <a class="btn-sm" href="#" target="_blank" rel="noopener">View Repo</a>
+          </div>
+        </article>
+
+        <article class="card project-card" data-type="web">
+          <div class="card-inner">
+            <h3>Travel Website (Itinerary Planner)</h3>
+            <p>Django web app to plan day-wise itineraries based on user preferences. Interactive maps and day planners.</p>
+            <p class="meta small"><strong>Tech:</strong> Django, JavaScript, Postgres</p>
+            <a class="btn-sm" href="#" target="_blank" rel="noopener">View Repo</a>
+          </div>
+        </article>
+
+        <article class="card project-card" data-type="ml">
+          <div class="card-inner">
+            <h3>Predictive Analytics (E-commerce)</h3>
+            <p>Customer insight platform using XGBoost for sales prediction and segmentation. Ongoing tuning to boost accuracy.</p>
+            <p class="meta small"><strong>Tech:</strong> XGBoost, Pandas, Python</p>
+            <a class="btn-sm" href="#" target="_blank" rel="noopener">View Repo</a>
+          </div>
+        </article>
+
+        <article class="card project-card" data-type="hardware">
+          <div class="card-inner">
+            <h3>Water Purity Detection</h3>
+            <p>Real-time turbidity sensor system for water quality measurement and monitoring with alerts.</p>
+            <p class="meta small"><strong>Tech:</strong> Sensors, Microcontroller, IoT</p>
+            <a class="btn-sm" href="#" target="_blank" rel="noopener">View Repo</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section container">
+      <h2 class="section-title">Skills & Tools</h2>
+      <div class="skills-grid">
+        <div class="skill">
+          <h4>Languages</h4>
+          <ul>
+            <li>Python · Java · C</li>
+          </ul>
+        </div>
+        <div class="skill">
+          <h4>Frameworks & Libraries</h4>
+          <ul>
+            <li>React Native · React · Django · Node.js · Express</li>
+          </ul>
+        </div>
+        <div class="skill">
+          <h4>Databases & Tools</h4>
+          <ul>
+            <li>MongoDB · SQL · Git · Docker · PyTorch</li>
+          </ul>
+        </div>
+        <div class="skill">
+          <h4>ML & Data</h4>
+          <ul>
+            <li>ML, Deep Learning, CNN, XGBoost, MLOps</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="certs">
+        <h4>Certifications & Awards</h4>
+        <ul>
+          <li>MongoDB Developer · GitUp Foundations · PyTorch Bootcamp</li>
+          <li>Second Prize — Snapchat filter · Second Prize — Graph Masters</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section container">
+      <h2 class="section-title">Contact</h2>
+      <div class="contact-grid">
+        <form id="contact-form" class="card contact-card" action="https://formspree.io/f/your-form-id" method="POST">
+          <label>
+            <span>Name</span>
+            <input type="text" name="name" required placeholder="Your name" />
+          </label>
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" required placeholder="you@example.com" />
+          </label>
+          <label>
+            <span>Message</span>
+            <textarea name="message" rows="6" required placeholder="Say hi..."></textarea>
+          </label>
+          <div class="form-row">
+            <button class="btn" type="submit">Send Message</button>
+            <button class="btn btn-ghost" type="button" id="copy-email">Copy Email</button>
+          </div>
+        </form>
+
+        <div class="contact-details">
+          <div class="card">
+            <h3>Get in touch</h3>
+            <p><strong>Email:</strong> <a href="mailto:snehareddybobbali@gmail.com">snehareddybobbali@gmail.com</a></p>
+            <p><strong>Phone:</strong> <a href="tel:+919553481375">9553481375</a></p>
+            <p><strong>Location:</strong> Hyderabad, India</p>
+            <p>Open to internships, collaborations, and research projects.</p>
+            <div class="socials">
+              <!-- Replace # with actual links -->
+              <a href="#" aria-label="GitHub">GitHub</a>
+              <a href="#" aria-label="LinkedIn">LinkedIn</a>
+              <a href="#" aria-label="Portfolio (PDF)">Resume</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Sneha Reddy — Built with ❤️ • <a href="#hero">Back to top</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
